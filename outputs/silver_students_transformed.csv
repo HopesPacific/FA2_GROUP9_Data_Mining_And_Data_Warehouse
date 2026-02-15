@@ -1,0 +1,398 @@
+Student_ID,Full_Name,Gender,DOB,Phone,Email,Program,Level,Intake_Year,Campus,Campus_ID,Source_Campus_File,Upload_Date,Campus_HUYE,Campus_KIGALI,Campus_MUSANZE,Gender_F,Gender_M,Prog_Ai,Prog_Computer Science,Prog_Cybersecurity,Prog_Data Science,Prog_Ict,Prog_Mobile Dev,Prog_Networks,Prog_Software Engineering,Prog_Web Development,Year_Group
+HYE20221000,Betty Niyonzima,F,2006-04-05,7814196100.0,betty.niyonzima@rp.ac.rw,Ict,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20231001,Grace Mukamazimpaka,M,2007-10-01,7880383740.0,grace.mukamazimpaka@rp.ac.rw,Software Engineering,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 3
+HYE20241002,Patrick Mukandori,F,1999-05-27,7854379230.0,patrick.mukandori@rp.ac.rw,Ict,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20251003,Diane Ingabire,M,2003-02-01,7823386870.0,diane.ingabire@rp.ac.rw,Computer Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+HYE20221004,Eric Mugabo,F,2000-06-18,7873662050.0,eric.mugabo@rp.ac.rw,Software Engineering,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 3
+HYE20231005,Sarah Gasana,F,2000-12-20,7893757100.0,sarah.gasana@rp.ac.rw,Software Engineering,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 4
+HYE20251007,Paul Bizimana,M,2004-09-01,7811926190.0,paul.bizimana@rp.ac.rw,Software Engineering,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 1
+HYE20221008,Grace Uwase,M,1999-09-19,7860070720.0,grace.uwase@rp.ac.rw,Software Engineering,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 3
+HYE20221012,Marie Mukamana,M,2003-03-28,7826262290.0,marie.mukamana@rp.ac.rw,Computer Science,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 4
+HYE20231013,Rose Mukamana,F,1998-05-11,,rose.mukamana@rp.ac.rw,Computer Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20241014,Jean Nsabimana,F,1999-06-11,7891477060.0,jean.nsabimana@rp.ac.rw,Data Science,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20251015,Faith Bizimana,M,2004-01-30,7859779310.0,faith.bizimana@rp.ac.rw,Ict,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,1,0,0,0,0,Year 2
+HYE20221016,John Uwamahoro,F,2002-07-12,,john.uwamahoro@rp.ac.rw,Software Engineering,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 3
+HYE20231017,Jean Ntawukuriryayo,F,2001-07-19,7876401840.0,jean.ntawukuriryayo@rp.ac.rw,Ict,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 3
+HYE20241018,Rachel Uwase,F,2004-02-04,7850984120.0,rachel.uwase@rp.ac.rw,Computer Science,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+HYE20251019,Betty Gasana,M,2001-11-05,7836079830.0,betty.gasana@rp.ac.rw,Computer Science,3,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20221020,Faith Ntawukuriryayo,F,2000-12-08,,faith.ntawukuriryayo@rp.ac.rw,Computer Science,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20231021,Diane Mugabo,F,1998-06-21,7871944160.0,diane.mugabo@rp.ac.rw,Computer Science,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+HYE20241022,Linda Uwase,F,2006-12-21,7835929740.0,linda.uwase@rp.ac.rw,Data Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20251023,Joseph Umutoni,M,2000-06-30,7828135430.0,joseph.umutoni@rp.ac.rw,Computer Science,3,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20241026,Eric Nsabimana,M,2005-06-24,7830908650.0,eric.nsabimana@rp.ac.rw,Data Science,3,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 3
+HYE20251027,Paul Bizimana,F,2004-07-03,7810068100.0,paul.bizimana@rp.ac.rw,Data Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20221028,Betty Mukandori,F,1999-01-18,7857611450.0,betty.mukandori@rp.ac.rw,Ict,1,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20231029,Paul Uwase,F,2000-09-26,7842620810.0,paul.uwase@rp.ac.rw,Data Science,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20241030,Betty Bizimana,M,2006-12-27,,betty.bizimana@rp.ac.rw,Data Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 2
+HYE20251031,Agnes Uwamahoro,F,2001-02-09,7889637150.0,agnes.uwamahoro@rp.ac.rw,Software Engineering,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 1
+HYE20221032,Linda Mukamazimpaka,F,2000-05-26,,linda.mukamazimpaka@rp.ac.rw,Data Science,1,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20231033,Rose Uwamahoro,M,2002-05-17,7873817340.0,rose.uwamahoro@rp.ac.rw,Data Science,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 4
+HYE20241034,John Uwase,M,2002-06-02,7888415050.0,john.uwase@rp.ac.rw,Ict,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,1,0,0,0,0,Year 2
+HYE20251035,Claude Niyonzima,F,2007-01-05,7866623190.0,claude.niyonzima@rp.ac.rw,Software Engineering,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 1
+HYE20221036,Agnes Mukamana,M,2000-09-04,7851487250.0,agnes.mukamana@rp.ac.rw,Software Engineering,1,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 1
+HYE20231037,Betty Nsabimana,M,2001-07-01,7837475340.0,betty.nsabimana@rp.ac.rw,Ict,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,1,0,0,0,0,Year 1
+HYE20241038,Paul Bizimana,F,1998-10-10,7816890250.0,paul.bizimana@rp.ac.rw,Data Science,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20251039,Rose Uwiragiye,M,2001-01-11,7883062610.0,rose.uwiragiye@rp.ac.rw,Software Engineering,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 1
+HYE20221040,Eric Uwase,F,2005-06-29,7885632020.0,eric.uwase@rp.ac.rw,Software Engineering,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 3
+HYE20231041,Rose Uwamahoro,M,2002-07-23,7896675660.0,rose.uwamahoro@rp.ac.rw,Computer Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+HYE20241042,Eric Umutoni,M,2006-05-14,7871911350.0,eric.umutoni@rp.ac.rw,Computer Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+HYE20251043,Rachel Mukamana,M,2003-11-19,7891235040.0,rachel.mukamana@rp.ac.rw,Software Engineering,3,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 3
+HYE20221044,Agnes Mukamana,F,1999-06-02,,agnes.mukamana@rp.ac.rw,Data Science,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 3
+HYE20231045,Paul Mugabo,M,1998-10-31,7890149650.0,paul.mugabo@rp.ac.rw,Computer Science,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 4
+HYE20241046,John Mukamazimpaka,F,2002-12-19,7847864010.0,john.mukamazimpaka@rp.ac.rw,Computer Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20251047,Linda Ntawukuriryayo,F,1999-10-04,7823620990.0,linda.ntawukuriryayo@rp.ac.rw,Software Engineering,4,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 4
+HYE20221048,Betty Nkurunziza,M,2005-01-04,,betty.nkurunziza@rp.ac.rw,Software Engineering,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 2
+HYE20231049,Claude Uwiragiye,F,2005-06-11,7858420820.0,claude.uwiragiye@rp.ac.rw,Software Engineering,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 2
+HYE20241050,Grace Uwiragiye,F,2004-06-18,7813480500.0,grace.uwiragiye@rp.ac.rw,Data Science,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20221052,Jean Ntawukuriryayo,M,2002-07-14,,jean.ntawukuriryayo@rp.ac.rw,Data Science,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 2
+HYE20231053,Jean Uwamahoro,F,2003-06-09,7831980370.0,jean.uwamahoro@rp.ac.rw,Data Science,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20241054,Peter Gasana,F,2006-01-14,7829707540.0,peter.gasana@rp.ac.rw,Data Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20251055,Claude Uwase,F,2006-11-01,7856346620.0,claude.uwase@rp.ac.rw,Data Science,4,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20221056,John Nsabimana,M,2005-10-27,7873285340.0,john.nsabimana@rp.ac.rw,Data Science,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 4
+HYE20231057,Alice Ntawukuriryayo,M,2004-08-14,7835519030.0,alice.ntawukuriryayo@rp.ac.rw,Ict,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,1,0,0,0,0,Year 2
+HYE20241058,Paul Niyonzima,M,2005-08-10,,paul.niyonzima@rp.ac.rw,Data Science,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 4
+HYE20251059,Faith Niyonzima,F,2001-03-23,7816022860.0,faith.niyonzima@rp.ac.rw,Computer Science,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+HYE20221060,Sarah Mukamazimpaka,M,2002-10-31,,sarah.mukamazimpaka@rp.ac.rw,Computer Science,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+HYE20231061,Jean Ntawukuriryayo,F,2000-11-11,7834011160.0,jean.ntawukuriryayo@rp.ac.rw,Data Science,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 3
+HYE20241062,Agnes Mukamana,F,2000-03-26,7881187220.0,agnes.mukamana@rp.ac.rw,Software Engineering,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 4
+HYE20251063,Irene Umutoni,F,2001-03-18,7818228250.0,irene.umutoni@rp.ac.rw,Ict,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20221064,Rachel Bizimana,F,1999-06-23,7883957850.0,rachel.bizimana@rp.ac.rw,Software Engineering,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 2
+HYE20231065,Joseph Niyonzima,M,2001-10-19,7890840650.0,joseph.niyonzima@rp.ac.rw,Data Science,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 3
+HYE20241066,Betty Gasana,M,2003-06-02,,betty.gasana@rp.ac.rw,Computer Science,3,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20251067,Paul Mukamazimpaka,F,2005-11-11,7847139250.0,paul.mukamazimpaka@rp.ac.rw,Data Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20221068,John Habimana,F,2004-01-22,7872245400.0,john.habimana@rp.ac.rw,Data Science,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 3
+HYE20241070,Eric Uwamahoro,F,1998-03-29,,eric.uwamahoro@rp.ac.rw,Ict,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20221072,Alice Niyonzima,M,2002-09-21,7812647620.0,alice.niyonzima@rp.ac.rw,Computer Science,1,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 1
+HYE20231073,Frank Mukamazimpaka,F,1998-07-09,7897484990.0,frank.mukamazimpaka@rp.ac.rw,Computer Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20241074,Frank Mukandori,F,2005-12-26,,frank.mukandori@rp.ac.rw,Computer Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20251075,Eric Mukamazimpaka,F,2006-03-08,7848334860.0,eric.mukamazimpaka@rp.ac.rw,Data Science,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20231077,Sarah Mukamana,M,2005-05-13,7868996440.0,sarah.mukamana@rp.ac.rw,Software Engineering,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 1
+HYE20241078,Eric Umutoni,F,2006-07-20,7854870280.0,eric.umutoni@rp.ac.rw,Data Science,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20251079,Diane Mukandori,F,2001-10-28,,diane.mukandori@rp.ac.rw,Computer Science,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+HYE20221080,Claude Nkurunziza,F,2002-12-16,7855651280.0,claude.nkurunziza@rp.ac.rw,Software Engineering,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 3
+HYE20241082,Diane Niyonzima,F,2007-05-07,7873788220.0,diane.niyonzima@rp.ac.rw,Data Science,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20221084,Sarah Bizimana,F,2006-05-13,7877184330.0,sarah.bizimana@rp.ac.rw,Ict,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20231085,Patrick Ingabire,F,2006-07-11,7834569260.0,patrick.ingabire@rp.ac.rw,Data Science,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 3
+HYE20241086,Claude Mugabo,M,2005-01-30,7863039300.0,claude.mugabo@rp.ac.rw,Computer Science,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 1
+HYE20251087,Faith Mugabo,M,2004-07-05,7825149230.0,faith.mugabo@rp.ac.rw,Software Engineering,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 1
+HYE20221088,Sarah Ntawukuriryayo,M,1999-12-08,7867619290.0,sarah.ntawukuriryayo@rp.ac.rw,Software Engineering,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 4
+HYE20231089,Rose Nsabimana,F,2001-09-12,7818785470.0,rose.nsabimana@rp.ac.rw,Ict,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20241090,Samuel Niyonzima,F,1999-06-13,7862048240.0,samuel.niyonzima@rp.ac.rw,Ict,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20251091,Eric Uwiragiye,M,2000-01-09,7881035800.0,eric.uwiragiye@rp.ac.rw,Software Engineering,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 1
+HYE20221092,Irene Ingabire,F,2007-04-29,7831986380.0,irene.ingabire@rp.ac.rw,Ict,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 4
+HYE20231093,Betty Ntawukuriryayo,F,2000-05-03,7850125810.0,betty.ntawukuriryayo@rp.ac.rw,Data Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20241094,Peter Mukamana,M,1999-02-25,7818754310.0,peter.mukamana@rp.ac.rw,Ict,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,1,0,0,0,0,Year 2
+HYE20221096,David Uwiragiye,F,2003-04-20,7833085380.0,david.uwiragiye@rp.ac.rw,Software Engineering,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 4
+HYE20231097,Paul Ntawukuriryayo,M,2000-03-09,,paul.ntawukuriryayo@rp.ac.rw,Data Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 2
+HYE20241098,Grace Niyonzima,M,2004-05-26,7858867330.0,grace.niyonzima@rp.ac.rw,Computer Science,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 4
+HYE20251099,Faith Mukamana,M,2001-11-13,7852555450.0,faith.mukamana@rp.ac.rw,Computer Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+HYE20221100,Patrick Ntawukuriryayo,F,2007-02-06,7887950780.0,patrick.ntawukuriryayo@rp.ac.rw,Ict,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 3
+HYE20231101,Paul Bizimana,F,2002-01-02,7889423300.0,paul.bizimana@rp.ac.rw,Data Science,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20241102,Claude Niyonzima,F,2006-12-10,7841342720.0,claude.niyonzima@rp.ac.rw,Ict,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20251103,Joseph Umutoni,M,1999-11-14,7859600150.0,joseph.umutoni@rp.ac.rw,Data Science,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 1
+HYE20221104,Grace Uwase,M,2006-05-30,,grace.uwase@rp.ac.rw,Computer Science,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20231105,Joseph Niyonzima,F,2002-02-28,7815433350.0,joseph.niyonzima@rp.ac.rw,Software Engineering,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 2
+HYE20241106,Joseph Nkurunziza,M,2000-12-02,7874925700.0,joseph.nkurunziza@rp.ac.rw,Data Science,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 1
+HYE20251107,Diane Niyonzima,F,2001-08-02,7884677260.0,diane.niyonzima@rp.ac.rw,Ict,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20221108,Jean Umutoni,F,2000-08-27,7895355050.0,jean.umutoni@rp.ac.rw,Ict,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 3
+HYE20231109,Eric Niyonzima,F,1998-10-30,7890306670.0,eric.niyonzima@rp.ac.rw,Ict,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20241110,Diane Mukandori,F,2005-12-15,7896923110.0,diane.mukandori@rp.ac.rw,Software Engineering,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 1
+HYE20251111,Faith Bizimana,M,2005-05-22,7838292400.0,faith.bizimana@rp.ac.rw,Computer Science,3,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20221112,Rachel Mukandori,M,2005-01-12,7879891660.0,rachel.mukandori@rp.ac.rw,Software Engineering,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 2
+HYE20231113,Eric Umutoni,M,2001-07-04,7891243850.0,eric.umutoni@rp.ac.rw,Computer Science,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20241114,Linda Uwamahoro,F,2002-04-23,7833635340.0,linda.uwamahoro@rp.ac.rw,Software Engineering,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 4
+HYE20251115,Sarah Nkurunziza,M,2003-02-09,7861764500.0,sarah.nkurunziza@rp.ac.rw,Data Science,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 1
+HYE20221116,John Nkurunziza,F,2002-06-29,7854371180.0,john.nkurunziza@rp.ac.rw,Data Science,1,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20231117,Diane Habimana,F,2001-10-20,,diane.habimana@rp.ac.rw,Computer Science,4,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+HYE20241118,Grace Nsabimana,M,2004-11-16,7834988090.0,grace.nsabimana@rp.ac.rw,Software Engineering,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 4
+HYE20251119,Linda Mukandori,M,2005-07-22,7860296510.0,linda.mukandori@rp.ac.rw,Computer Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+HYE20221120,David Uwamahoro,F,2006-08-09,7890605930.0,david.uwamahoro@rp.ac.rw,Computer Science,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+HYE20231121,Faith Mugabo,M,2007-10-16,7844207340.0,faith.mugabo@rp.ac.rw,Data Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 2
+HYE20241122,Betty Gasana,M,2007-09-24,7899443870.0,betty.gasana@rp.ac.rw,Software Engineering,3,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 3
+HYE20251123,Faith Gasana,F,2001-11-29,7844775440.0,faith.gasana@rp.ac.rw,Data Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20221124,Claude Uwiragiye,M,2002-12-17,7858256360.0,claude.uwiragiye@rp.ac.rw,Software Engineering,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 2
+HYE20241126,Rachel Mugabo,F,2001-03-22,7889809150.0,rachel.mugabo@rp.ac.rw,Computer Science,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20251127,Rachel Mugabo,F,2000-02-03,7816096810.0,rachel.mugabo@rp.ac.rw,Computer Science,4,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+HYE20221128,Emmanuel Mukamana,F,2003-02-04,7897966050.0,emmanuel.mukamana@rp.ac.rw,Ict,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 3
+HYE20231129,Peter Bizimana,F,2007-11-04,7842407080.0,peter.bizimana@rp.ac.rw,Ict,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20241130,Faith Uwase,M,2001-05-21,7849513900.0,faith.uwase@rp.ac.rw,Computer Science,3,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+HYE20251131,David Ntawukuriryayo,F,1999-02-07,7859499090.0,david.ntawukuriryayo@rp.ac.rw,Data Science,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20221132,Alice Mugabo,M,1998-11-16,7823735550.0,alice.mugabo@rp.ac.rw,Ict,4,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,1,0,0,0,0,Year 4
+HYE20231133,Marie Ntawukuriryayo,M,2003-09-22,,marie.ntawukuriryayo@rp.ac.rw,Data Science,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 1
+HYE20251135,Frank Ntawukuriryayo,F,2002-09-18,7832721190.0,frank.ntawukuriryayo@rp.ac.rw,Ict,2,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 2
+HYE20221136,Jean Mukandori,F,2007-05-13,7875944290.0,jean.mukandori@rp.ac.rw,Data Science,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 3
+HYE20231137,Linda Uwase,F,1998-05-12,7841621770.0,linda.uwase@rp.ac.rw,Data Science,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20241138,David Mukandori,F,2006-06-17,7817421690.0,david.mukandori@rp.ac.rw,Software Engineering,2,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 2
+HYE20251139,Grace Mukamazimpaka,F,2007-11-13,7856163160.0,grace.mukamazimpaka@rp.ac.rw,Data Science,4,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 4
+HYE20221140,Rachel Habimana,M,2007-07-11,7860312940.0,rachel.habimana@rp.ac.rw,Data Science,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 2
+HYE20231141,Faith Nkurunziza,F,1999-01-14,7865408930.0,faith.nkurunziza@rp.ac.rw,Computer Science,2,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+HYE20241142,Alice Uwiragiye,M,2000-02-18,7865862140.0,alice.uwiragiye@rp.ac.rw,Data Science,3,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 3
+HYE20251143,Joseph Mukamana,M,2003-02-10,7899531630.0,joseph.mukamana@rp.ac.rw,Software Engineering,4,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 4
+HYE20241146,Patrick Habimana,F,2005-01-27,7818139360.0,patrick.habimana@rp.ac.rw,Software Engineering,4,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,Year 4
+HYE20251147,Peter Gasana,F,1998-02-18,7812639350.0,peter.gasana@rp.ac.rw,Data Science,1,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 1
+HYE20221148,Claude Nsabimana,F,2000-10-30,7897977270.0,claude.nsabimana@rp.ac.rw,Data Science,2,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,1,0,0,0,0,0,Year 2
+HYE20231149,Frank Nsabimana,F,1999-01-18,7823525270.0,frank.nsabimana@rp.ac.rw,Ict,3,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 3
+HYE20221024,Eric Uwase,M,2007-06-18,7856829400.0,eric.uwase@rp.ac.rw,Software Engineering,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Year 3
+HYE20241010,Joseph Ntawukuriryayo,F,2005-04-15,7843747540.0,joseph.ntawukuriryayo@rp.ac.rw,Ict,1,2024,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 1
+HYE20231145,Faith Umutoni,F,2003-03-03,7891977010.0,faith.umutoni@rp.ac.rw,Computer Science,1,2023,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+HYE20251011,Agnes Nkurunziza,M,2001-02-14,7815270210.0,agnes.nkurunziza@rp.ac.rw,Data Science,4,2025,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,0,1,0,0,0,1,0,0,0,0,0,Year 4
+HYE20221144,John Mukamazimpaka,F,2000-12-04,,john.mukamazimpaka@rp.ac.rw,Ict,3,2022,HUYE,HYE,HUYE_students.csv,2026-02-12 14:29:51,1,0,0,1,0,0,0,0,0,1,0,0,0,0,Year 3
+KGL20221000,Diane Umutoni,F,1998-01-09,7865366050.0,diane.umutoni@rp.ac.rw,Ai,2,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 2
+KGL20231001,Sarah Mukamana,F,2003-02-02,7840557170.0,sarah.mukamana@rp.ac.rw,Networks,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20251003,Samuel Mukamana,M,2003-11-22,7853643210.0,samuel.mukamana@rp.ac.rw,Networks,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 1
+KGL20221004,Marie Mukandori,M,2007-08-24,7851820750.0,marie.mukandori@rp.ac.rw,Ai,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 3
+KGL20231005,Sarah Mukamana,F,1999-11-26,7883753730.0,sarah.mukamana@rp.ac.rw,Networks,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 1
+KGL20251007,Emmanuel Ntawukuriryayo,F,1999-01-28,7883429000.0,emmanuel.ntawukuriryayo@rp.ac.rw,Cybersecurity,3,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 3
+KGL20221008,Eric Uwamahoro,F,1998-03-04,7815230040.0,eric.uwamahoro@rp.ac.rw,Networks,1,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 1
+KGL20231009,Paul Uwamahoro,F,2000-01-04,7895760750.0,paul.uwamahoro@rp.ac.rw,Networks,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 4
+KGL20241010,Joseph Niyonzima,M,2001-12-21,7837845170.0,joseph.niyonzima@rp.ac.rw,Cybersecurity,2,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 2
+KGL20251011,Agnes Mugabo,M,2002-09-01,7815590290.0,agnes.mugabo@rp.ac.rw,Networks,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 1
+KGL20221012,Jean Uwamahoro,M,2006-05-04,7825652950.0,jean.uwamahoro@rp.ac.rw,Cybersecurity,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 4
+KGL20231013,Paul Nkurunziza,F,2003-06-13,7888267780.0,paul.nkurunziza@rp.ac.rw,Networks,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20241014,Frank Ingabire,M,2007-01-17,7872254990.0,frank.ingabire@rp.ac.rw,Networks,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 4
+KGL20221016,Marie Umutoni,F,2006-05-22,7830073450.0,marie.umutoni@rp.ac.rw,Computer Science,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 3
+KGL20231017,Rose Gasana,M,2006-06-14,,rose.gasana@rp.ac.rw,Ai,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 1
+KGL20221020,Patrick Mukandori,M,2000-11-20,,patrick.mukandori@rp.ac.rw,Computer Science,1,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 1
+KGL20231021,Marie Uwase,M,2000-11-20,7855595270.0,marie.uwase@rp.ac.rw,Computer Science,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+KGL20241022,Diane Ingabire,F,2004-03-01,7887504360.0,diane.ingabire@rp.ac.rw,Networks,2,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 2
+KGL20251023,Samuel Uwiragiye,F,2003-12-13,7880808540.0,samuel.uwiragiye@rp.ac.rw,Computer Science,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20221024,Eric Uwase,F,2002-02-16,7872556470.0,eric.uwase@rp.ac.rw,Ai,1,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 1
+KGL20231025,Agnes Nsabimana,F,2001-01-29,7853070930.0,agnes.nsabimana@rp.ac.rw,Computer Science,2,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+KGL20241026,Marie Ingabire,M,2002-05-07,7836224430.0,marie.ingabire@rp.ac.rw,Cybersecurity,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 4
+KGL20251027,Betty Uwamahoro,F,2001-06-16,7894737730.0,betty.uwamahoro@rp.ac.rw,Computer Science,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20221028,Samuel Ingabire,F,2006-10-08,7855609900.0,samuel.ingabire@rp.ac.rw,Computer Science,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 3
+KGL20241030,Agnes Uwamahoro,M,1998-03-16,7858519060.0,agnes.uwamahoro@rp.ac.rw,Ai,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 4
+KGL20251031,Diane Mukamana,M,2007-08-10,7885961250.0,diane.mukamana@rp.ac.rw,Ai,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 4
+KGL20221032,Samuel Niyonzima,F,2002-06-28,7883017300.0,samuel.niyonzima@rp.ac.rw,Networks,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20231033,Peter Umutoni,F,2003-07-26,7845331940.0,peter.umutoni@rp.ac.rw,Computer Science,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20241034,Agnes Mugabo,F,2005-11-07,7845661160.0,agnes.mugabo@rp.ac.rw,Ai,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 1
+KGL20251035,Diane Uwase,F,1998-08-15,7869632520.0,diane.uwase@rp.ac.rw,Cybersecurity,3,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 3
+KGL20221036,Claude Gasana,F,2000-05-06,7864319460.0,claude.gasana@rp.ac.rw,Cybersecurity,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 4
+KGL20231037,Samuel Bizimana,M,2000-01-23,7878786660.0,samuel.bizimana@rp.ac.rw,Cybersecurity,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 4
+KGL20241038,Agnes Nsabimana,F,2006-09-08,7888877940.0,agnes.nsabimana@rp.ac.rw,Ai,3,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 3
+KGL20251039,Jean Uwamahoro,F,2007-01-03,7836439380.0,jean.uwamahoro@rp.ac.rw,Computer Science,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20221040,Rachel Nkurunziza,F,2006-08-22,7861377200.0,rachel.nkurunziza@rp.ac.rw,Ai,2,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 2
+KGL20231041,Linda Mukandori,M,2003-07-05,7888355370.0,linda.mukandori@rp.ac.rw,Networks,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 3
+KGL20241042,Grace Umutoni,F,2001-11-06,,grace.umutoni@rp.ac.rw,Computer Science,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+KGL20251043,Peter Niyonzima,M,1998-07-08,7895500840.0,peter.niyonzima@rp.ac.rw,Computer Science,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 4
+KGL20221044,Claude Mukandori,F,2006-01-12,7839838270.0,claude.mukandori@rp.ac.rw,Cybersecurity,1,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 1
+KGL20231045,Sarah Niyonzima,M,2000-12-12,7839283670.0,sarah.niyonzima@rp.ac.rw,Computer Science,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+KGL20241046,Sarah Mugabo,F,2007-01-30,,sarah.mugabo@rp.ac.rw,Ai,3,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 3
+KGL20251047,Diane Mukandori,M,2006-01-02,7858667520.0,diane.mukandori@rp.ac.rw,Networks,3,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 3
+KGL20221048,Grace Ntawukuriryayo,F,2007-02-26,7864442670.0,grace.ntawukuriryayo@rp.ac.rw,Ai,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20231049,Joseph Habimana,M,1999-09-10,7817815330.0,joseph.habimana@rp.ac.rw,Networks,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 4
+KGL20241050,Peter Gasana,F,2007-11-13,7891774860.0,peter.gasana@rp.ac.rw,Ai,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20221052,Peter Mugabo,M,1998-11-01,7857261170.0,peter.mugabo@rp.ac.rw,Computer Science,1,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 1
+KGL20231053,Joseph Mugabo,M,2005-09-20,,joseph.mugabo@rp.ac.rw,Computer Science,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+KGL20241054,Patrick Uwase,M,1998-09-16,7823245210.0,patrick.uwase@rp.ac.rw,Cybersecurity,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 1
+KGL20231057,Grace Mukamazimpaka,F,2001-03-31,7810955010.0,grace.mukamazimpaka@rp.ac.rw,Networks,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20251059,Agnes Niyonzima,M,2007-12-05,7855440320.0,agnes.niyonzima@rp.ac.rw,Computer Science,3,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+KGL20221060,Alice Bizimana,F,1998-10-14,7823909240.0,alice.bizimana@rp.ac.rw,Ai,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20231061,Agnes Mukamazimpaka,F,2006-08-12,7841967430.0,agnes.mukamazimpaka@rp.ac.rw,Cybersecurity,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 3
+KGL20241062,Marie Nsabimana,F,2007-09-13,,marie.nsabimana@rp.ac.rw,Ai,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20251063,Alice Mukamana,F,2003-05-08,7853260480.0,alice.mukamana@rp.ac.rw,Ai,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 1
+KGL20221064,Rose Ingabire,M,2003-07-01,7893754560.0,rose.ingabire@rp.ac.rw,Cybersecurity,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 3
+KGL20231065,David Nsabimana,M,2004-12-31,,david.nsabimana@rp.ac.rw,Computer Science,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 1
+KGL20241066,Linda Gasana,F,2002-08-28,7830780090.0,linda.gasana@rp.ac.rw,Cybersecurity,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 1
+KGL20251067,Paul Uwase,F,1998-11-18,7810935820.0,paul.uwase@rp.ac.rw,Cybersecurity,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 4
+KGL20221068,Faith Mukamana,F,2002-05-23,7847854640.0,faith.mukamana@rp.ac.rw,Ai,1,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 1
+KGL20231069,Diane Mukamana,F,2007-07-10,7882547960.0,diane.mukamana@rp.ac.rw,Ai,2,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 2
+KGL20251071,Claude Nkurunziza,F,2007-09-10,7839674960.0,claude.nkurunziza@rp.ac.rw,Networks,2,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 2
+KGL20221072,Claude Mugabo,F,2007-04-18,7891415920.0,claude.mugabo@rp.ac.rw,Computer Science,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 3
+KGL20231073,Rose Uwase,F,2007-07-03,7888068440.0,rose.uwase@rp.ac.rw,Ai,2,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 2
+KGL20221076,Rose Nsabimana,F,2002-07-21,7883080370.0,rose.nsabimana@rp.ac.rw,Computer Science,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20231077,Claude Umutoni,M,1999-12-30,7841542420.0,claude.umutoni@rp.ac.rw,Computer Science,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 4
+KGL20241078,Rose Nkurunziza,F,2003-08-02,7887693030.0,rose.nkurunziza@rp.ac.rw,Computer Science,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20251079,Sarah Uwase,F,2006-06-21,7859135950.0,sarah.uwase@rp.ac.rw,Cybersecurity,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 1
+KGL20221080,Sarah Uwiragiye,F,2007-09-02,7893298710.0,sarah.uwiragiye@rp.ac.rw,Ai,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 3
+KGL20231081,Paul Uwase,F,1999-03-06,7850698350.0,paul.uwase@rp.ac.rw,Computer Science,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+KGL20241082,Agnes Bizimana,M,2004-02-13,7818377410.0,agnes.bizimana@rp.ac.rw,Computer Science,3,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 3
+KGL20251083,Joseph Ingabire,F,2006-10-17,,joseph.ingabire@rp.ac.rw,Networks,3,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20221084,Patrick Ntawukuriryayo,M,2003-04-02,7819409670.0,patrick.ntawukuriryayo@rp.ac.rw,Cybersecurity,2,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 2
+KGL20231085,Diane Niyonzima,F,2003-10-02,7830193710.0,diane.niyonzima@rp.ac.rw,Computer Science,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 1
+KGL20241086,Emmanuel Habimana,F,2004-10-08,7872693400.0,emmanuel.habimana@rp.ac.rw,Ai,3,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 3
+KGL20251087,Betty Umutoni,M,2004-05-12,7895719540.0,betty.umutoni@rp.ac.rw,Computer Science,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 1
+KGL20221088,Rachel Niyonzima,M,2000-04-20,7834949720.0,rachel.niyonzima@rp.ac.rw,Computer Science,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 4
+KGL20231089,Samuel Nkurunziza,F,2001-12-04,7841825230.0,samuel.nkurunziza@rp.ac.rw,Cybersecurity,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 3
+KGL20241090,John Bizimana,M,2006-06-16,7880583910.0,john.bizimana@rp.ac.rw,Networks,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 1
+KGL20251091,David Nkurunziza,F,2005-07-22,7890349960.0,david.nkurunziza@rp.ac.rw,Networks,2,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 2
+KGL20221092,Irene Habimana,M,2001-08-21,,irene.habimana@rp.ac.rw,Cybersecurity,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 4
+KGL20241094,Peter Mugabo,F,2003-06-12,7894467500.0,peter.mugabo@rp.ac.rw,Networks,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 1
+KGL20251095,Grace Mukandori,F,2004-07-06,7814956420.0,grace.mukandori@rp.ac.rw,Cybersecurity,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 4
+KGL20221096,Linda Nkurunziza,F,2005-01-05,,linda.nkurunziza@rp.ac.rw,Networks,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 4
+KGL20231097,Peter Niyonzima,F,2007-01-12,7874962590.0,peter.niyonzima@rp.ac.rw,Cybersecurity,2,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 2
+KGL20241098,Patrick Ntawukuriryayo,M,2002-09-26,7854670890.0,patrick.ntawukuriryayo@rp.ac.rw,Ai,2,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 2
+KGL20251099,Jean Umutoni,M,2004-04-07,,jean.umutoni@rp.ac.rw,Ai,3,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 3
+KGL20241102,Eric Uwamahoro,F,1999-12-10,7811445220.0,eric.uwamahoro@rp.ac.rw,Ai,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 1
+KGL20221104,Sarah Nkurunziza,M,2006-07-02,7855315350.0,sarah.nkurunziza@rp.ac.rw,Ai,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 3
+KGL20241106,Samuel Uwiragiye,F,2004-09-23,7885333180.0,samuel.uwiragiye@rp.ac.rw,Networks,3,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20251107,Grace Mugabo,F,1999-12-16,,grace.mugabo@rp.ac.rw,Ai,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20231109,David Habimana,F,2003-11-20,7844039070.0,david.habimana@rp.ac.rw,Ai,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20241114,Samuel Habimana,M,2001-07-13,7836217900.0,samuel.habimana@rp.ac.rw,Ai,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 1
+KGL20231117,Linda Bizimana,M,2006-07-22,7853156890.0,linda.bizimana@rp.ac.rw,Cybersecurity,2,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 2
+KGL20251119,Claude Niyonzima,M,2000-02-07,7892802900.0,claude.niyonzima@rp.ac.rw,Networks,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 1
+KGL20221120,David Uwiragiye,M,2000-10-05,7855932610.0,david.uwiragiye@rp.ac.rw,Cybersecurity,2,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 2
+KGL20231121,Paul Mukandori,F,2003-08-06,7861855440.0,paul.mukandori@rp.ac.rw,Ai,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20241122,Rachel Mukamana,F,2000-05-14,7890669310.0,rachel.mukamana@rp.ac.rw,Computer Science,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 4
+KGL20251123,Sarah Niyonzima,M,2004-06-29,7858916850.0,sarah.niyonzima@rp.ac.rw,Networks,4,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 4
+KGL20221124,Jean Bizimana,F,2004-08-22,7818441060.0,jean.bizimana@rp.ac.rw,Computer Science,3,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 3
+KGL20231125,Sarah Mukandori,M,2005-04-19,7868845010.0,sarah.mukandori@rp.ac.rw,Ai,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 1
+KGL20241126,Irene Mukandori,F,2004-08-17,7846315180.0,irene.mukandori@rp.ac.rw,Cybersecurity,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 4
+KGL20221128,Agnes Mugabo,F,2003-02-10,7894761880.0,agnes.mugabo@rp.ac.rw,Cybersecurity,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 4
+KGL20241130,Irene Uwiragiye,F,2000-09-16,,irene.uwiragiye@rp.ac.rw,Networks,2,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 2
+KGL20251131,Betty Uwamahoro,M,2001-01-01,7828259730.0,betty.uwamahoro@rp.ac.rw,Networks,2,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 2
+KGL20231133,Sarah Niyonzima,M,2003-01-01,7842391300.0,sarah.niyonzima@rp.ac.rw,Ai,1,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 1
+KGL20241134,David Mukamana,F,2005-01-26,7880971190.0,david.mukamana@rp.ac.rw,Networks,3,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,0,0,0,0,1,0,0,Year 3
+KGL20221136,Frank Nkurunziza,M,2007-12-13,,frank.nkurunziza@rp.ac.rw,Networks,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 4
+KGL20231137,Irene Uwiragiye,F,2003-10-13,7874558720.0,irene.uwiragiye@rp.ac.rw,Cybersecurity,2,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 2
+KGL20251139,Frank Ingabire,M,2006-07-09,7862944510.0,frank.ingabire@rp.ac.rw,Computer Science,2,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Year 2
+KGL20221140,Betty Mukamazimpaka,M,2003-01-20,7884953160.0,betty.mukamazimpaka@rp.ac.rw,Cybersecurity,2,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 2
+KGL20241142,Jean Niyonzima,F,2005-12-09,7822947320.0,jean.niyonzima@rp.ac.rw,Cybersecurity,1,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 1
+KGL20251143,Joseph Umutoni,M,2005-10-15,7875802140.0,joseph.umutoni@rp.ac.rw,Ai,2,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 2
+KGL20231145,Grace Mukamana,M,2002-10-12,7819146160.0,grace.mukamana@rp.ac.rw,Ai,3,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 3
+KGL20241146,Grace Uwase,M,2006-09-14,7887654360.0,grace.uwase@rp.ac.rw,Ai,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Year 4
+KGL20221148,Betty Uwiragiye,F,2004-06-09,7855163290.0,betty.uwiragiye@rp.ac.rw,Cybersecurity,4,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,0,1,0,0,0,0,0,0,Year 4
+KGL20231149,David Uwamahoro,F,2007-09-05,7887374140.0,david.uwamahoro@rp.ac.rw,Ai,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20251115,John Mukamana,F,2002-10-03,7843268390.0,john.mukamana@rp.ac.rw,Ai,1,2025,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 1
+KGL20241138,Emmanuel Mukamana,M,2003-01-02,7832481080.0,emmanuel.mukamana@rp.ac.rw,Cybersecurity,4,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,1,0,0,0,0,0,0,Year 4
+KGL20231129,Samuel Nkurunziza,F,2000-05-01,7874563750.0,samuel.nkurunziza@rp.ac.rw,Ai,4,2023,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,1,0,0,0,0,0,0,0,0,Year 4
+KGL20221100,Rose Nsabimana,M,2006-05-12,7899587670.0,rose.nsabimana@rp.ac.rw,Networks,2,2022,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Year 2
+KGL20241110,Rose Mugabo,F,2001-01-05,7820132690.0,rose.mugabo@rp.ac.rw,Computer Science,2,2024,KIGALI,KGL,KIGALI_students.xlsx,2026-02-12 14:29:51,0,1,0,1,0,0,1,0,0,0,0,0,0,0,Year 2
+MSZ20221000,Joseph Uwamahoro,F,2001-11-23,7871762350.0,joseph.uwamahoro@rp.ac.rw,Web Development,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20231001,Linda Nkurunziza,F,2007-08-22,,linda.nkurunziza@rp.ac.rw,Ict,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20241002,Alice Uwase,F,1998-07-04,,alice.uwase@rp.ac.rw,Mobile Dev,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20221004,Eric Nkurunziza,F,2002-03-30,7873095250.0,eric.nkurunziza@rp.ac.rw,Computer Science,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20231005,Patrick Niyonzima,F,2003-10-04,7898190270.0,patrick.niyonzima@rp.ac.rw,Ict,2,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20241006,Grace Umutoni,F,2005-01-13,7837127760.0,grace.umutoni@rp.ac.rw,Web Development,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20221008,Sarah Uwamahoro,M,2000-11-01,7864921850.0,sarah.uwamahoro@rp.ac.rw,Mobile Dev,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20231009,Frank Bizimana,M,2006-01-31,,frank.bizimana@rp.ac.rw,Mobile Dev,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20241010,Rose Ntawukuriryayo,M,2000-07-31,7841057500.0,rose.ntawukuriryayo@rp.ac.rw,Web Development,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20251011,Samuel Mukamazimpaka,F,2006-03-10,7828279940.0,samuel.mukamazimpaka@rp.ac.rw,Computer Science,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20221012,Betty Ingabire,M,2004-10-21,7885855580.0,betty.ingabire@rp.ac.rw,Ict,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20231013,Peter Uwase,F,1998-04-28,7813257010.0,peter.uwase@rp.ac.rw,Computer Science,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20241014,John Bizimana,F,2000-07-22,7845049040.0,john.bizimana@rp.ac.rw,Mobile Dev,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20251015,Betty Mugabo,F,2000-05-02,7836685720.0,betty.mugabo@rp.ac.rw,Web Development,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20221016,Jean Uwamahoro,M,1999-05-24,,jean.uwamahoro@rp.ac.rw,Ict,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20231017,John Bizimana,M,2004-02-02,7844333830.0,john.bizimana@rp.ac.rw,Computer Science,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20241018,Rachel Mukamazimpaka,F,2005-11-17,7874462000.0,rachel.mukamazimpaka@rp.ac.rw,Web Development,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20251019,Paul Bizimana,M,2000-10-01,7842691480.0,paul.bizimana@rp.ac.rw,Mobile Dev,2,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20221020,Claude Uwamahoro,M,2002-04-03,7844122970.0,claude.uwamahoro@rp.ac.rw,Ict,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20231021,Jean Mukandori,F,2006-07-22,7855411810.0,jean.mukandori@rp.ac.rw,Web Development,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20241022,Irene Mukamana,F,2003-07-06,7817345180.0,irene.mukamana@rp.ac.rw,Mobile Dev,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20251023,Agnes Uwiragiye,M,2005-11-07,7847900300.0,agnes.uwiragiye@rp.ac.rw,Web Development,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20221024,Frank Uwiragiye,M,1998-10-03,7894428760.0,frank.uwiragiye@rp.ac.rw,Web Development,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20231025,Faith Nsabimana,F,1998-06-24,,faith.nsabimana@rp.ac.rw,Web Development,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20241026,Joseph Bizimana,F,1999-06-09,7835369720.0,joseph.bizimana@rp.ac.rw,Mobile Dev,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20221028,Paul Mukamazimpaka,M,2004-08-23,7898510570.0,paul.mukamazimpaka@rp.ac.rw,Web Development,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20241030,Rose Nkurunziza,F,2005-12-28,7894746400.0,rose.nkurunziza@rp.ac.rw,Web Development,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20251031,David Mukandori,F,2006-05-10,,david.mukandori@rp.ac.rw,Computer Science,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20221032,Agnes Mugabo,F,2000-11-25,7898122560.0,agnes.mugabo@rp.ac.rw,Mobile Dev,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20231033,Samuel Mukamana,F,1999-11-13,7839191120.0,samuel.mukamana@rp.ac.rw,Ict,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20241034,Jean Uwase,F,2001-01-05,7823034690.0,jean.uwase@rp.ac.rw,Computer Science,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 2
+MSZ20251035,Betty Uwase,F,2004-07-30,7847659990.0,betty.uwase@rp.ac.rw,Computer Science,4,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20221036,Eric Bizimana,M,2004-01-07,7838979590.0,eric.bizimana@rp.ac.rw,Ict,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20231037,Betty Niyonzima,M,1998-01-16,7885058500.0,betty.niyonzima@rp.ac.rw,Web Development,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20251039,Alice Niyonzima,F,2006-05-31,7841304030.0,alice.niyonzima@rp.ac.rw,Ict,4,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20221040,David Ntawukuriryayo,M,2001-09-09,7828079600.0,david.ntawukuriryayo@rp.ac.rw,Mobile Dev,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20231041,Samuel Ntawukuriryayo,F,1999-09-03,7841572540.0,samuel.ntawukuriryayo@rp.ac.rw,Mobile Dev,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 3
+MSZ20241042,Joseph Umutoni,F,2006-03-21,7819047710.0,joseph.umutoni@rp.ac.rw,Computer Science,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20251043,Betty Nsabimana,F,1998-07-08,7841565290.0,betty.nsabimana@rp.ac.rw,Computer Science,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20221044,Claude Habimana,M,2001-08-30,7857652170.0,claude.habimana@rp.ac.rw,Web Development,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20241046,John Habimana,M,2005-12-31,7824294260.0,john.habimana@rp.ac.rw,Web Development,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20251047,Paul Mukandori,F,2007-09-13,,paul.mukandori@rp.ac.rw,Computer Science,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20221048,David Gasana,F,2002-08-14,7816321860.0,david.gasana@rp.ac.rw,Ict,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20231049,Faith Bizimana,F,2007-09-01,7861963810.0,faith.bizimana@rp.ac.rw,Ict,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20241050,Jean Umutoni,M,2001-03-18,7882671930.0,jean.umutoni@rp.ac.rw,Computer Science,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 2
+MSZ20251051,Paul Ingabire,F,2004-12-30,,paul.ingabire@rp.ac.rw,Ict,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20241054,Paul Uwamahoro,M,2005-05-11,7875638250.0,paul.uwamahoro@rp.ac.rw,Mobile Dev,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20251055,Eric Mukamazimpaka,M,1999-01-22,7816368400.0,eric.mukamazimpaka@rp.ac.rw,Mobile Dev,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 3
+MSZ20221056,Irene Mukandori,F,2000-05-13,7891269550.0,irene.mukandori@rp.ac.rw,Computer Science,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 2
+MSZ20231057,Jean Uwase,F,2005-07-11,,jean.uwase@rp.ac.rw,Ict,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20241058,Sarah Nsabimana,M,2001-07-28,7877184950.0,sarah.nsabimana@rp.ac.rw,Web Development,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20251059,Jean Mukamana,F,2000-01-13,,jean.mukamana@rp.ac.rw,Web Development,2,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20221060,Diane Bizimana,M,2003-02-26,7864224390.0,diane.bizimana@rp.ac.rw,Mobile Dev,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20231061,Rose Ntawukuriryayo,M,1999-08-05,7882161080.0,rose.ntawukuriryayo@rp.ac.rw,Computer Science,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20241062,Jean Uwamahoro,M,2001-03-21,,jean.uwamahoro@rp.ac.rw,Mobile Dev,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20251063,Diane Mukamazimpaka,F,2001-06-16,7852531070.0,diane.mukamazimpaka@rp.ac.rw,Computer Science,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20221064,Irene Uwiragiye,M,2001-09-19,7884394470.0,irene.uwiragiye@rp.ac.rw,Mobile Dev,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 3
+MSZ20231065,Peter Uwamahoro,M,2002-05-11,,peter.uwamahoro@rp.ac.rw,Computer Science,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20241066,Samuel Uwase,F,2005-06-12,,samuel.uwase@rp.ac.rw,Computer Science,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20251067,Irene Mukamana,M,2007-10-28,7823293720.0,irene.mukamana@rp.ac.rw,Web Development,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20221068,Rachel Mukamazimpaka,F,2002-05-15,7860230100.0,rachel.mukamazimpaka@rp.ac.rw,Ict,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20241070,Rachel Nkurunziza,F,2002-03-18,7847982800.0,rachel.nkurunziza@rp.ac.rw,Mobile Dev,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20251071,Claude Niyonzima,F,2000-04-16,7872518630.0,claude.niyonzima@rp.ac.rw,Computer Science,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20221072,Diane Ingabire,F,2003-08-05,7816387800.0,diane.ingabire@rp.ac.rw,Web Development,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20231073,Betty Gasana,M,2004-01-21,7838591250.0,betty.gasana@rp.ac.rw,Web Development,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20241074,Agnes Niyonzima,M,2002-06-30,7832163220.0,agnes.niyonzima@rp.ac.rw,Web Development,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20251075,John Mugabo,F,1998-03-03,,john.mugabo@rp.ac.rw,Ict,2,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20221076,Sarah Bizimana,M,2002-04-02,7896859560.0,sarah.bizimana@rp.ac.rw,Computer Science,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20231077,Marie Mugabo,F,2006-07-06,,marie.mugabo@rp.ac.rw,Computer Science,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20241078,Rose Mukamazimpaka,F,2003-12-15,,rose.mukamazimpaka@rp.ac.rw,Mobile Dev,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20221080,Frank Bizimana,F,2000-03-31,7846535620.0,frank.bizimana@rp.ac.rw,Mobile Dev,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20231081,Jean Mukandori,F,2005-04-25,7864878030.0,jean.mukandori@rp.ac.rw,Mobile Dev,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20241082,Rachel Niyonzima,F,2007-12-22,7894444050.0,rachel.niyonzima@rp.ac.rw,Web Development,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20221084,Jean Niyonzima,F,2007-04-05,7833717590.0,jean.niyonzima@rp.ac.rw,Computer Science,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20231085,Joseph Mukandori,M,2007-12-01,7836798860.0,joseph.mukandori@rp.ac.rw,Ict,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20241086,Samuel Umutoni,F,2003-07-13,7817945550.0,samuel.umutoni@rp.ac.rw,Ict,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20251087,Rachel Uwiragiye,F,1999-03-22,7859479690.0,rachel.uwiragiye@rp.ac.rw,Ict,2,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20221088,Peter Mugabo,F,2003-02-11,7893926330.0,peter.mugabo@rp.ac.rw,Computer Science,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20231089,Joseph Nkurunziza,F,2002-10-18,7815372970.0,joseph.nkurunziza@rp.ac.rw,Ict,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20241090,Irene Ingabire,F,2003-08-04,7868383630.0,irene.ingabire@rp.ac.rw,Ict,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20251091,Grace Mukamazimpaka,F,2002-09-17,7862261260.0,grace.mukamazimpaka@rp.ac.rw,Mobile Dev,4,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20221092,Linda Uwamahoro,M,2001-12-01,7891880460.0,linda.uwamahoro@rp.ac.rw,Computer Science,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20231093,Eric Nsabimana,F,2003-07-01,7818063390.0,eric.nsabimana@rp.ac.rw,Ict,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20241094,Samuel Mukamana,F,2005-01-22,7875494720.0,samuel.mukamana@rp.ac.rw,Ict,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20251095,Frank Mugabo,M,2005-08-04,7867302780.0,frank.mugabo@rp.ac.rw,Ict,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20221096,Eric Bizimana,M,1999-06-07,7833140850.0,eric.bizimana@rp.ac.rw,Computer Science,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20231097,Rachel Nkurunziza,M,1998-05-09,7824186110.0,rachel.nkurunziza@rp.ac.rw,Mobile Dev,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 3
+MSZ20241098,Diane Mugabo,M,2006-10-29,7888142250.0,diane.mugabo@rp.ac.rw,Computer Science,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 2
+MSZ20251099,Samuel Ntawukuriryayo,F,2006-03-07,,samuel.ntawukuriryayo@rp.ac.rw,Web Development,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20221100,Alice Uwiragiye,F,2007-05-06,,alice.uwiragiye@rp.ac.rw,Mobile Dev,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20231101,Joseph Mukamana,M,1999-12-03,7815114430.0,joseph.mukamana@rp.ac.rw,Mobile Dev,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20231105,Joseph Mukamana,F,1998-10-26,7851704430.0,joseph.mukamana@rp.ac.rw,Computer Science,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20241106,Patrick Ntawukuriryayo,F,2001-11-01,7830841660.0,patrick.ntawukuriryayo@rp.ac.rw,Web Development,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20251107,Linda Umutoni,M,1999-01-06,7837042860.0,linda.umutoni@rp.ac.rw,Ict,4,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20221108,Patrick Umutoni,F,2007-04-21,7865361000.0,patrick.umutoni@rp.ac.rw,Mobile Dev,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20241110,Patrick Uwiragiye,M,2004-09-18,7822460160.0,patrick.uwiragiye@rp.ac.rw,Ict,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20251111,Marie Mukamazimpaka,M,2001-03-30,,marie.mukamazimpaka@rp.ac.rw,Mobile Dev,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20221112,Irene Uwiragiye,M,2003-09-28,7893688000.0,irene.uwiragiye@rp.ac.rw,Mobile Dev,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20231113,Linda Uwamahoro,F,2006-02-20,7888310110.0,linda.uwamahoro@rp.ac.rw,Mobile Dev,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20251115,Betty Nkurunziza,M,1999-12-03,7831791000.0,betty.nkurunziza@rp.ac.rw,Mobile Dev,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 3
+MSZ20231117,Agnes Mukamana,M,1999-06-24,7847922950.0,agnes.mukamana@rp.ac.rw,Ict,2,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20241118,Claude Gasana,F,2003-04-01,7823570720.0,claude.gasana@rp.ac.rw,Mobile Dev,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20221120,John Gasana,F,2002-08-07,,john.gasana@rp.ac.rw,Computer Science,3,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20231121,Sarah Umutoni,F,1999-12-09,7869758820.0,sarah.umutoni@rp.ac.rw,Mobile Dev,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20241122,Faith Mukamazimpaka,F,2006-09-28,7826227270.0,faith.mukamazimpaka@rp.ac.rw,Web Development,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 1
+MSZ20251123,Frank Uwamahoro,M,2006-01-18,7888766500.0,frank.uwamahoro@rp.ac.rw,Computer Science,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20221124,Marie Habimana,M,2005-05-16,7895620690.0,marie.habimana@rp.ac.rw,Web Development,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 4
+MSZ20231125,Linda Uwase,F,2005-09-07,7848142670.0,linda.uwase@rp.ac.rw,Computer Science,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20251127,Rachel Uwase,M,2003-12-29,7882328330.0,rachel.uwase@rp.ac.rw,Ict,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20221128,Frank Nsabimana,F,2005-04-28,7823886510.0,frank.nsabimana@rp.ac.rw,Ict,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20231129,Rose Umutoni,M,2001-12-25,7898677770.0,rose.umutoni@rp.ac.rw,Computer Science,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20241130,Peter Habimana,M,2000-10-04,7866247270.0,peter.habimana@rp.ac.rw,Mobile Dev,4,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 4
+MSZ20251131,Peter Nsabimana,F,2001-12-21,7819129830.0,peter.nsabimana@rp.ac.rw,Ict,2,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20221132,Linda Umutoni,M,1998-08-13,7834154980.0,linda.umutoni@rp.ac.rw,Computer Science,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20231133,Betty Mugabo,M,2004-09-18,7827126190.0,betty.mugabo@rp.ac.rw,Ict,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20241134,David Mukamazimpaka,F,2006-03-01,,david.mukamazimpaka@rp.ac.rw,Web Development,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20251135,Rachel Ntawukuriryayo,M,2007-02-01,7892503070.0,rachel.ntawukuriryayo@rp.ac.rw,Computer Science,1,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20221136,Agnes Uwase,F,2006-04-03,7877886870.0,agnes.uwase@rp.ac.rw,Computer Science,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 1
+MSZ20231137,Irene Habimana,M,2000-04-06,,irene.habimana@rp.ac.rw,Ict,2,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 2
+MSZ20241138,Alice Habimana,F,2001-02-05,7866372820.0,alice.habimana@rp.ac.rw,Web Development,2,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20251139,Rose Ingabire,F,1998-11-28,7868567630.0,rose.ingabire@rp.ac.rw,Web Development,2,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20221140,Patrick Niyonzima,F,2000-05-25,7857496760.0,patrick.niyonzima@rp.ac.rw,Mobile Dev,1,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20231141,Paul Niyonzima,F,2002-04-14,7834828640.0,paul.niyonzima@rp.ac.rw,Ict,1,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20241142,Linda Ntawukuriryayo,F,2002-03-13,7882908740.0,linda.ntawukuriryayo@rp.ac.rw,Ict,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 3
+MSZ20251143,Jean Mukamazimpaka,F,2006-06-18,7847817250.0,jean.mukamazimpaka@rp.ac.rw,Computer Science,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20221144,Alice Habimana,F,2002-08-14,7835817350.0,alice.habimana@rp.ac.rw,Mobile Dev,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 2
+MSZ20231145,Linda Mukandori,F,2007-09-13,7849278720.0,linda.mukandori@rp.ac.rw,Computer Science,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20241146,Agnes Bizimana,F,2005-05-05,7824566830.0,agnes.bizimana@rp.ac.rw,Mobile Dev,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 1
+MSZ20251147,Agnes Umutoni,M,2007-12-06,7875341810.0,agnes.umutoni@rp.ac.rw,Mobile Dev,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Year 3
+MSZ20221148,John Umutoni,M,1998-10-22,,john.umutoni@rp.ac.rw,Web Development,2,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Year 2
+MSZ20231149,Eric Umutoni,F,1999-09-23,7840325380.0,eric.umutoni@rp.ac.rw,Web Development,3,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Year 3
+MSZ20231029,Faith Mukamazimpaka,M,2001-04-21,7895001480.0,faith.mukamazimpaka@rp.ac.rw,Computer Science,4,2023,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20221104,Faith Uwase,F,2002-12-22,,faith.uwase@rp.ac.rw,Computer Science,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20221116,David Nkurunziza,F,1999-05-16,7889109210.0,david.nkurunziza@rp.ac.rw,Computer Science,4,2022,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 4
+MSZ20241038,Peter Habimana,M,2003-10-19,7817327890.0,peter.habimana@rp.ac.rw,Ict,1,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Year 1
+MSZ20251119,Sarah Ntawukuriryayo,F,2002-11-20,7860959270.0,sarah.ntawukuriryayo@rp.ac.rw,Ict,4,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,1,0,0,0,0,Year 4
+MSZ20241102,Alice Uwase,F,2007-07-04,7816456660.0,alice.uwase@rp.ac.rw,Computer Science,3,2024,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Year 3
+MSZ20251027,Claude Umutoni,F,2002-10-02,7861445890.0,claude.umutoni@rp.ac.rw,Mobile Dev,3,2025,MUSANZE,MSZ,MUSANZE_students.csv,2026-02-12 14:29:51,0,0,1,1,0,0,0,0,0,0,1,0,0,0,Year 3

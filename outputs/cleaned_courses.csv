@@ -1,0 +1,75 @@
+Course_Code,Course_Title,Credits,Level,Semester,Campus,Campus_ID,Source_Campus_File,Upload_Date
+SE105,Machine Learning,6,1,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+SE119,Iot,3,3,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+ICT126,Hci,5,1,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+MOB137,Software Engineering,5,2,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+ICT144,Statistics,5,4,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+NET151,Software Engineering,3,1,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+CYB168,Hci,5,4,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+AI173,Computer Networks,4,4,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+WEB184,Cybersecurity,4,4,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+SE194,Programming Fundamentals,5,4,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+WEB209,Operating Systems,4,4,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+NET217,Cybersecurity,4,2,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+MOB223,Data Analysis,5,2,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+WEB231,Iot,3,3,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+ICT243,Database Systems,5,4,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+CS251,Computer Graphics,6,2,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+CS267,Data Analysis,4,3,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+CYB277,Mobile Apps,5,1,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+CS285,Statistics,6,4,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+WEB292,Statistics,6,1,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+NET317,Hci,6,2,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+ICT322,Algorithms,4,4,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+SE337,Software Engineering,5,4,1,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+CYB340,Iot,6,4,2,HUYE,HYE,HUYE_courses.csv,2026-02-12 14:29:51
+MOB104,Data Structures,6,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+NET117,Mobile Apps,4,4,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+SE121,Operating Systems,3,3,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+AI132,Programming Fundamentals,3,2,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+ICT146,Cybersecurity,4,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+WEB153,Mobile Apps,3,1,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+WEB169,System Design,5,3,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+CYB178,Mobile Apps,4,4,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+ICT189,Iot,6,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+AI191,Web Development,6,1,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+MOB207,Data Structures,3,3,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+AI212,Project Management,5,4,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+NET220,Database Systems,6,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+CYB239,Discrete Math,6,3,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+NET249,Machine Learning,3,1,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+SE256,Computer Networks,6,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+NET262,Statistics,5,3,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+ICT273,Mobile Apps,5,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+ICT283,Algorithms,4,4,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+CS298,System Design,4,2,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+DS304,Machine Learning,6,3,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+SE318,Machine Learning,8,3,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+CYB328,Cloud Computing,3,4,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+AI336,Statistics,6,1,2,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+SE345,Programming Fundamentals,5,2,1,KIGALI,KGL,KIGALI_courses.xlsx,2026-02-12 14:29:51
+CS104,Programming Fundamentals,3,4,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+NET119,Algorithms,3,3,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+ICT128,Ethics In Computing,3,3,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+CS136,Iot,5,1,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+CS148,Computer Networks,4,1,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+MOB159,Machine Learning,3,3,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+DS162,Algorithms,4,4,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+AI171,Computer Networks,5,1,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+DS184,System Design,5,3,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+CYB195,Machine Learning,5,1,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+AI206,Web Development,6,2,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+SE210,Algorithms,6,2,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+ICT224,Cloud Computing,6,3,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+SE233,Hci,6,3,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+WEB245,Machine Learning,4,2,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+AI259,Data Analysis,4,4,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+AI262,Project Management,5,2,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+DS275,Iot,3,3,2,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+MOB286,Iot,4,3,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+SE291,Ai Fundamentals,4,4,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+NET303,Hci,4,3,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+ICT319,Software Engineering,6,1,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+NET328,Web Development,4,2,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+MOB334,Project Management,4,1,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51
+SE341,System Design,3,1,1,MUSANZE,MSZ,MUSANZE_courses.csv,2026-02-12 14:29:51

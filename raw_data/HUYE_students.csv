@@ -1,0 +1,158 @@
+Student_ID,Full_Name,Gender,DOB,Phone,Email,Program,Level,Intake_Year,Campus
+HYE20221000,Samuel NSABIMANA,M,07-11-2000,0788041673,samuel.nsabimana@rp.ac.rw,ICT,2,2022,HUYE
+HYE20231001,Claude MUKAMAZIMPAKA,Female,08-14-2003,0785144262,claude.mukamazimpaka@rp.ac.rw,Computer Science,1,2023,HUYE
+HYE20241002,Claude GASANA,Male,,0788017196,claude.gasana@rp.ac.rw,Computer Science,3,2024,HUYE
+HYE20251003,Marie NTAWUKURIRYAYO,Male,20/09/2001,0788464915,marie.ntawukuriryayo@rp.ac.rw,Computer Science,1,2025,HUYE
+HYE20221004,SAMUEL UWASE,,12-12-2006,0784950170,samuel.uwase@rp.ac.rw,Software Engineering,3,2022,HUYE
+HYE20231005,Faith NSABIMANA,f,05-30-2006,,faith.nsabimana@rp.ac.rw,Data Science,1,2023,HUYE
+HYE20241006,Patrick NTAWUKURIRYAYO,M,1998-07-07,,patrick.ntawukuriryayo@rp.ac.rw,Data Science,2,2024,HUYE
+HYE20251007,Betty NSABIMANA,F,,0788721351,betty.nsabimana@rp.ac.rw,Computer Science,3,2025,HUYE
+HYE20221008,Emmanuel MUKANDORI,,09-28-2003,,emmanuel.mukandori@rp.ac.rw,Data Science,4,2022,HUYE
+HYE20231009,Sarah MUKAMAZIMPAKA,f,,,,ICT,3,2023,HUYE
+HYE20241010,Grace BIZIMANA,M,2004-12-05,0787500902,grace.bizimana@rp.ac.rw,Computer Science,3,2024,HUYE
+HYE20251011,Rachel NTAWUKURIRYAYO,Female,04-16-1999,0787214536,rachel.ntawukuriryayo@rp.ac.rw,Software Engineering,2,2025,HUYE
+HYE20221012,diane nsabimana,,04-23-2001,0782367082,diane.nsabimana@rp.ac.rw,Data Science,2,2022,HUYE
+HYE20231013,Eric UWASE,Female,2001-10-20,0786758120,eric.uwase@rp.ac.rw,ICT,2,2023,HUYE
+HYE20241014,Eric MUKANDORI,,31/12/2000,0783201681,,ICT,1,2024,HUYE
+HYE20251015,Eric UWAMAHORO,f,,,eric.uwamahoro@rp.ac.rw,ICT,4,2025,HUYE
+HYE20221016,Samuel MUKAMAZIMPAKA,F,1998-07-20,0786802675,samuel.mukamazimpaka@rp.ac.rw,ICT,1,2022,HUYE
+HYE20231017,grace mukandori,,2001-10-22,0789465232,grace.mukandori@rp.ac.rw,software engineering,4,2023,HUYE
+HYE20241018,Peter MUKANDORI,F,03-07-2002,,peter.mukandori@rp.ac.rw,Software Engineering,2,2024,HUYE
+HYE20251019,Betty NSABIMANA,,2006-10-30,0789400067,betty.nsabimana@rp.ac.rw,Computer Science,4,2025,HUYE
+HYE20221020,Linda UWAMAHORO,M,02-23-2005,0781427851,linda.uwamahoro@rp.ac.rw,Computer Science,4,2022,HUYE
+HYE20231021,peter mugabo,F,14/12/2001,0782875988,peter.mugabo@rp.ac.rw,Computer Science,3,2023,HUYE
+HYE20241022,  Linda BIZIMANA  ,Female,2006-05-02,0783890036,linda.bizimana@rp.ac.rw,ICT,4,2024,HUYE
+HYE20251023,Alice NKURUNZIZA,M,27/06/2004,0784511195,alice.nkurunziza@rp.ac.rw,Software Engineering,1,2025,HUYE
+HYE20221024,FAITH MUKANDORI,F,2004-09-20,0789292055,faith.mukandori@rp.ac.rw,ICT,4,2022,HUYE
+HYE20231025,Faith NKURUNZIZA,Female,03-23-2000,0781406146,faith.nkurunziza@rp.ac.rw,Software Engineering,3,2023,HUYE
+HYE20241026,Faith MUKAMAZIMPAKA,Male,06-23-2007,0781796836,faith.mukamazimpaka@rp.ac.rw,ICT,2,2024,HUYE
+HYE20251027,Emmanuel NTAWUKURIRYAYO,F,11/05/2003,0784925389,emmanuel.ntawukuriryayo@rp.ac.rw,ICT,2,2025,HUYE
+HYE20221028,Agnes MUKAMAZIMPAKA,m,06-02-2005,0787956416,agnes.mukamazimpaka@rp.ac.rw,software engineering,2,2022,HUYE
+HYE20231029,eric habimana,f,2006-12-03,,eric.habimana@rp.ac.rw,Software Engineering,3,2023,HUYE
+HYE20241030,Sarah UWIRAGIYE,m,,0786830414,sarah.uwiragiye@rp.ac.rw,ICT,4,2024,HUYE
+HYE20251031,Irene MUGABO,f,18/03/2001,0785301585,irene.mugabo@rp.ac.rw,ICT,2,2025,HUYE
+HYE20221032,Claude NIYONZIMA,F,11-13-2005,0787045725,claude.niyonzima@rp.ac.rw,Software Engineering,3,2022,HUYE
+HYE20231033,Jean MUGABO,F,28/10/2007,0785468169,,Computer Science,3,2023,HUYE
+HYE20241034,Samuel MUKAMAZIMPAKA,F,25/03/2005,0785229135,samuel.mukamazimpaka@rp.ac.rw,ICT,2,2024,HUYE
+HYE20251035,John GASANA,Female,28/07/2005,0784001173,john.gasana@rp.ac.rw,data science,3,2025,HUYE
+HYE20221036,David UMUTONI,F,09-01-2002,0785036925,david.umutoni@rp.ac.rw,ICT,3,2022,HUYE
+HYE20231037,Rose INGABIRE,f,2004-07-18,0788712882,rose.ingabire@rp.ac.rw,Data Science,3,2023,HUYE
+HYE20241038,Alice UMUTONI,Male,2001-09-30,0787752568,alice.umutoni@rp.ac.rw,ICT,2,2024,HUYE
+HYE20251039,Eric NIYONZIMA,Male,21/02/2007,,eric.niyonzima@rp.ac.rw,Software Engineering,1,2025,HUYE
+HYE20221040,Claude NIYONZIMA,F,2000-06-16,0784724891,claude.niyonzima@rp.ac.rw,ict,2,2022,HUYE
+HYE20231041,Joseph MUKAMAZIMPAKA,Male,11-27-2001,,,ICT,4,2023,HUYE
+HYE20241042,Joseph UMUTONI,Male,06-25-2002,,joseph.umutoni@rp.ac.rw,Data Science,1,2024,HUYE
+HYE20251043,Betty UMUTONI,m,21/05/2003,0785959294,betty.umutoni@rp.ac.rw,ICT,1,2025,HUYE
+HYE20221044,Claude NSABIMANA,,2004-03-13,0781550147,,Data Science,2,2022,HUYE
+HYE20231045,jean umutoni,M,05/01/1999,0788136832,jean.umutoni@rp.ac.rw,computer science,1,2023,HUYE
+HYE20241046,ALICE MUKAMAZIMPAKA,F,07-08-1998,0788195744,alice.mukamazimpaka@rp.ac.rw,Computer Science,3,2024,HUYE
+HYE20251047,Peter NIYONZIMA,Male,11-05-2004,0787585505,peter.niyonzima@rp.ac.rw,computer science,2,2025,HUYE
+HYE20221048,Peter NTAWUKURIRYAYO,m,25/04/2001,0783874117,peter.ntawukuriryayo@rp.ac.rw,Computer Science,2,2022,HUYE
+HYE20231049,Jean NKURUNZIZA,Male,2007-08-10,0783759046,jean.nkurunziza@rp.ac.rw,Computer Science,4,2023,HUYE
+HYE20241050,Emmanuel BIZIMANA,m,12/02/2002,0786416797,emmanuel.bizimana@rp.ac.rw,Computer Science,2,2024,HUYE
+HYE20251051,Diane UWASE,F,,0786017655,diane.uwase@rp.ac.rw,ICT,4,2025,HUYE
+HYE20221052,Rachel UMUTONI,M,2002-01-29,0782050618,rachel.umutoni@rp.ac.rw,Computer Science,3,2022,HUYE
+HYE20231053,Joseph NIYONZIMA,Female,2005-05-23,0781554328,joseph.niyonzima@rp.ac.rw,Data Science,3,2023,HUYE
+HYE20241054,Claude NTAWUKURIRYAYO,F,24/06/2002,0789550740,claude.ntawukuriryayo@rp.ac.rw,Computer Science,4,2024,HUYE
+HYE20251055,Linda NTAWUKURIRYAYO,Female,2002-04-19,0788981757,linda.ntawukuriryayo@rp.ac.rw,Computer Science,4,2025,HUYE
+HYE20221056,Patrick BIZIMANA,M,05-18-2003,0781506658,patrick.bizimana@rp.ac.rw,Computer Science,1,2022,HUYE
+HYE20231057,Rachel NIYONZIMA,M,11/05/2003,0783397254,rachel.niyonzima@rp.ac.rw,Software Engineering,4,2023,HUYE
+HYE20241058,FAITH NTAWUKURIRYAYO,Male,02-22-2005,0786969900,faith.ntawukuriryayo@rp.ac.rw,Computer Science,2,2024,HUYE
+HYE20251059,John HABIMANA,Female,1998-09-11,0788405357,john.habimana@rp.ac.rw,ICT,4,2025,HUYE
+HYE20221060,  Samuel MUKAMANA  ,m,1999-07-19,0781366206,samuel.mukamana@rp.ac.rw,ICT,2,2022,HUYE
+HYE20231061,Irene MUGABO,Female,11-11-2007,0782966398,irene.mugabo@rp.ac.rw,Data Science,1,2023,HUYE
+HYE20241062,David MUGABO,Male,1998-05-17,0782050589,david.mugabo@rp.ac.rw,Software Engineering,3,2024,HUYE
+HYE20251063,  Grace NSABIMANA  ,,1998-05-29,0787233337,grace.nsabimana@rp.ac.rw,data science,2,2025,HUYE
+HYE20221064,John NKURUNZIZA,M,03-13-2002,0785824257,john.nkurunziza@rp.ac.rw,Computer Science,1,2022,HUYE
+HYE20231065,Agnes INGABIRE,Female,12/03/2002,0784401719,agnes.ingabire@rp.ac.rw,Computer Science,1,2023,HUYE
+HYE20241066,Marie UWIRAGIYE,M,,0782106621,marie.uwiragiye@rp.ac.rw,Computer Science,2,2024,HUYE
+HYE20251067,Irene MUKAMANA,Female,29/06/2000,0782330187,irene.mukamana@rp.ac.rw,Data Science,4,2025,HUYE
+HYE20221068,Rose UWAMAHORO,Female,12-20-2007,0783996417,rose.uwamahoro@rp.ac.rw,ICT,1,2022,HUYE
+HYE20231069,Samuel UWAMAHORO,,05-14-2004,0788805764,samuel.uwamahoro@rp.ac.rw,Computer Science,4,2023,HUYE
+HYE20241070,David INGABIRE,M,,,david.ingabire@rp.ac.rw,Software Engineering,3,2024,HUYE
+HYE20251071,joseph niyonzima,F,04-21-2003,0787047378,joseph.niyonzima@rp.ac.rw,Software Engineering,3,2025,HUYE
+HYE20221072,Frank GASANA,f,18/05/2002,0782606988,frank.gasana@rp.ac.rw,Software Engineering,1,2022,HUYE
+HYE20231073,John NSABIMANA,F,2001-11-13,0787164553,john.nsabimana@rp.ac.rw,Computer Science,3,2023,HUYE
+HYE20241074,Claude UWAMAHORO,m,2004-01-16,0781920739,claude.uwamahoro@rp.ac.rw,Computer Science,2,2024,HUYE
+HYE20251075,Rose MUKAMANA,F,08-27-2007,0782832884,rose.mukamana@rp.ac.rw,ICT,2,2025,HUYE
+HYE20221076,Diane MUGABO,f,07-08-2006,0785760509,diane.mugabo@rp.ac.rw,Data Science,3,2022,HUYE
+HYE20231077,Jean BIZIMANA,M,,0788415102,jean.bizimana@rp.ac.rw,Computer Science,3,2023,HUYE
+HYE20241078,Linda NIYONZIMA,F,03-04-2005,0789518201,linda.niyonzima@rp.ac.rw,ICT,4,2024,HUYE
+HYE20251079,Claude BIZIMANA,Female,12-04-2003,0786327947,claude.bizimana@rp.ac.rw,ICT,4,2025,HUYE
+HYE20221080,Betty UWASE,Male,05-10-2003,,betty.uwase@rp.ac.rw,ict,3,2022,HUYE
+HYE20231081,Joseph BIZIMANA,Female,2003-03-24,0784795899,joseph.bizimana@rp.ac.rw,ICT,3,2023,HUYE
+HYE20241082,Marie INGABIRE,,28/11/2006,0787967104,marie.ingabire@rp.ac.rw,Computer Science,3,2024,HUYE
+HYE20251083,Irene UWASE,Female,07-24-2001,,irene.uwase@rp.ac.rw,Computer Science,3,2025,HUYE
+HYE20221084,Grace UWAMAHORO,F,2007-06-21,,grace.uwamahoro@rp.ac.rw,Computer Science,1,2022,HUYE
+HYE20231085,marie habimana,Female,2006-01-25,0784237364,marie.habimana@rp.ac.rw,Computer Science,4,2023,HUYE
+HYE20241086,Agnes UWASE,M,11-18-2004,0787549030,agnes.uwase@rp.ac.rw,ICT,2,2024,HUYE
+HYE20251087,John HABIMANA,,01-21-1998,0785884337,john.habimana@rp.ac.rw,Data Science,1,2025,HUYE
+HYE20221088,Frank MUKAMANA,F,08/03/2007,0784911040,frank.mukamana@rp.ac.rw,Computer Science,1,2022,HUYE
+HYE20231089,Patrick MUKANDORI,M,04-08-1998,0788391820,patrick.mukandori@rp.ac.rw,ICT,4,2023,HUYE
+HYE20241090,Grace UWIRAGIYE,F,11-24-1998,0789457980,grace.uwiragiye@rp.ac.rw,Data Science,3,2024,HUYE
+HYE20251091,Irene NKURUNZIZA,,04/11/2003,0784837242,,ICT,3,2025,HUYE
+HYE20221092,Patrick NSABIMANA,,02-07-1998,0782228380,patrick.nsabimana@rp.ac.rw,ict,2,2022,HUYE
+HYE20231093,Faith GASANA,Male,2004-10-14,0783787170,,Computer Science,3,2023,HUYE
+HYE20241094,Peter UMUTONI,m,2005-06-28,0788256794,peter.umutoni@rp.ac.rw,data science,4,2024,HUYE
+HYE20251095,Agnes UWIRAGIYE,Female,2005-08-05,,agnes.uwiragiye@rp.ac.rw,ICT,2,2025,HUYE
+HYE20221096,Agnes NIYONZIMA,Female,10-07-2000,0789883982,agnes.niyonzima@rp.ac.rw,Data Science,2,2022,HUYE
+HYE20231097,ALICE INGABIRE,m,09-07-2001,0784018208,alice.ingabire@rp.ac.rw,ICT,1,2023,HUYE
+HYE20241098,rachel umutoni,Male,13/08/1998,0782127613,,Data Science,1,2024,HUYE
+HYE20251099,Linda UWASE,Female,30/08/2000,0789029085,linda.uwase@rp.ac.rw,ICT,2,2025,HUYE
+HYE20221100,Agnes NTAWUKURIRYAYO,Female,2002-05-27,0788612770,agnes.ntawukuriryayo@rp.ac.rw,Software Engineering,1,2022,HUYE
+HYE20231101,Sarah HABIMANA,m,08-19-1999,0789042866,sarah.habimana@rp.ac.rw,data science,2,2023,HUYE
+HYE20241102,Jean INGABIRE,f,,,jean.ingabire@rp.ac.rw,Data Science,2,2024,HUYE
+HYE20251103,Patrick HABIMANA,Male,10-20-1999,0782789772,patrick.habimana@rp.ac.rw,Software Engineering,3,2025,HUYE
+HYE20221104,Patrick MUGABO,m,1999-04-23,0789566954,patrick.mugabo@rp.ac.rw,ict,2,2022,HUYE
+HYE20231105,  Marie BIZIMANA  ,f,11-02-2003,0789877784,marie.bizimana@rp.ac.rw,Software Engineering,2,2023,HUYE
+HYE20241106,alice habimana,Male,,0781099125,alice.habimana@rp.ac.rw,ict,1,2024,HUYE
+HYE20251107,Joseph MUKAMANA,F,2007-04-11,,joseph.mukamana@rp.ac.rw,Data Science,2,2025,HUYE
+HYE20221108,Samuel NKURUNZIZA,Female,13/05/2005,0788201669,samuel.nkurunziza@rp.ac.rw,Computer Science,2,2022,HUYE
+HYE20231109,Linda MUKANDORI,Male,12/10/2005,0787902714,linda.mukandori@rp.ac.rw,ICT,4,2023,HUYE
+HYE20241110,Peter GASANA,m,2005-01-31,,peter.gasana@rp.ac.rw,Computer Science,4,2024,HUYE
+HYE20251111,John MUKAMAZIMPAKA,f,,0788918153,john.mukamazimpaka@rp.ac.rw,Computer Science,2,2025,HUYE
+HYE20221112,Patrick NKURUNZIZA,Male,2000-11-30,0781616869,patrick.nkurunziza@rp.ac.rw,ICT,3,2022,HUYE
+HYE20231113,faith niyonzima,F,,0786801406,faith.niyonzima@rp.ac.rw,ICT,4,2023,HUYE
+HYE20241114,Joseph NIYONZIMA,f,11/07/1998,0787568823,joseph.niyonzima@rp.ac.rw,Computer Science,1,2024,HUYE
+HYE20251115,Grace UWASE,Female,05/02/2003,,grace.uwase@rp.ac.rw,ICT,1,2025,HUYE
+HYE20221116,Faith UWASE,m,12-28-2001,,faith.uwase@rp.ac.rw,computer science,1,2022,HUYE
+HYE20231117,diane mugabo,m,2000-10-05,0782012498,diane.mugabo@rp.ac.rw,Data Science,3,2023,HUYE
+HYE20241118,Diane INGABIRE,f,,0786133330,diane.ingabire@rp.ac.rw,Data Science,1,2024,HUYE
+HYE20251119,Patrick GASANA,f,28/02/2005,0788208466,patrick.gasana@rp.ac.rw,Computer Science,3,2025,HUYE
+HYE20221120,Peter INGABIRE,M,01-02-2003,0787918185,peter.ingabire@rp.ac.rw,Computer Science,3,2022,HUYE
+HYE20231121,diane uwamahoro,Female,03/07/2002,0781729578,,ICT,3,2023,HUYE
+HYE20241122,Jean UWASE,Female,03-13-2003,0784685354,,Data Science,3,2024,HUYE
+HYE20251123,samuel uwamahoro,F,,0785723507,samuel.uwamahoro@rp.ac.rw,Software Engineering,4,2025,HUYE
+HYE20221124,Emmanuel NTAWUKURIRYAYO,F,2004-10-10,0781621521,,Computer Science,1,2022,HUYE
+HYE20231125,Patrick GASANA,Female,14/03/2003,0784375922,patrick.gasana@rp.ac.rw,data science,3,2023,HUYE
+HYE20241126,CLAUDE MUKAMANA,Male,21/07/2002,0782618522,claude.mukamana@rp.ac.rw,computer science,4,2024,HUYE
+HYE20251127,Eric UMUTONI,f,01/11/2005,0782869599,eric.umutoni@rp.ac.rw,Software Engineering,1,2025,HUYE
+HYE20221128,  Linda NSABIMANA  ,Female,1998-12-20,0787527540,linda.nsabimana@rp.ac.rw,ICT,4,2022,HUYE
+HYE20231129,Rachel UWIRAGIYE,Male,,0788698276,rachel.uwiragiye@rp.ac.rw,ICT,4,2023,HUYE
+HYE20241130,Emmanuel UWIRAGIYE,f,02-04-1998,,emmanuel.uwiragiye@rp.ac.rw,Data Science,3,2024,HUYE
+HYE20251131,BETTY NKURUNZIZA,Female,,0784324650,betty.nkurunziza@rp.ac.rw,Computer Science,2,2025,HUYE
+HYE20221132,Faith UWAMAHORO,F,2004-05-17,0781099535,faith.uwamahoro@rp.ac.rw,Data Science,2,2022,HUYE
+HYE20231133,Linda UWASE,Male,06/11/2003,0784769376,linda.uwase@rp.ac.rw,ICT,1,2023,HUYE
+HYE20241134,Samuel GASANA,m,25/01/2007,0788064288,samuel.gasana@rp.ac.rw,Data Science,2,2024,HUYE
+HYE20251135,Rose HABIMANA,M,27/12/2006,0781432634,rose.habimana@rp.ac.rw,Data Science,4,2025,HUYE
+HYE20221136,Irene BIZIMANA,Male,04/12/1999,0785120585,,Computer Science,2,2022,HUYE
+HYE20231137,Claude INGABIRE,M,09-19-1998,,claude.ingabire@rp.ac.rw,Computer Science,1,2023,HUYE
+HYE20241138,David BIZIMANA,,1998-09-22,0785504367,david.bizimana@rp.ac.rw,Software Engineering,3,2024,HUYE
+HYE20251139,Alice GASANA,f,1999-10-23,0787521391,alice.gasana@rp.ac.rw,Computer Science,4,2025,HUYE
+HYE20221140,GRACE MUKAMANA,m,2005-11-23,0786620511,grace.mukamana@rp.ac.rw,ict,3,2022,HUYE
+HYE20231141,Linda GASANA,m,15/11/2003,0784245365,linda.gasana@rp.ac.rw,software engineering,3,2023,HUYE
+HYE20241142,Rose MUKANDORI,,02/08/1999,0781651122,rose.mukandori@rp.ac.rw,Data Science,2,2024,HUYE
+HYE20251143,John HABIMANA,f,2004-11-23,0786430990,,ICT,4,2025,HUYE
+HYE20221144,Marie NSABIMANA,Male,24/03/1999,0786615157,marie.nsabimana@rp.ac.rw,software engineering,4,2022,HUYE
+HYE20231145,Patrick GASANA,M,02-18-2002,0787690455,patrick.gasana@rp.ac.rw,ict,1,2023,HUYE
+HYE20241146,Claude MUKANDORI,f,1999-03-23,0786843592,claude.mukandori@rp.ac.rw,Computer Science,3,2024,HUYE
+HYE20251147,Marie NSABIMANA,,19/11/2001,,marie.nsabimana@rp.ac.rw,data science,2,2025,HUYE
+HYE20221148,  Eric UMUTONI  ,f,27/11/2006,0785364660,eric.umutoni@rp.ac.rw,ICT,1,2022,HUYE
+HYE20231149,Peter UWAMAHORO,f,1998-10-06,0786438680,peter.uwamahoro@rp.ac.rw,Computer Science,2,2023,HUYE
+HYE20241126,Claude Mukamana,Male,21/07/2002,0782618522,claude.mukamana@rp.ac.rw,computer science,4,2024,HUYE
+HYE20251119,Patrick Gasana,f,28/02/2005,0788208466,patrick.gasana@rp.ac.rw,Computer Science,3,2025,HUYE
+HYE20251079,Claude BIZIMANA,Female,12-04-2003,0786327947,claude.bizimana@rp.ac.rw,ICT,4,2025,HUYE
+HYE20241050,Emmanuel BIZIMANA,m,12/02/2002,0786416797,emmanuel.bizimana@rp.ac.rw,Computer Science,2,2024,HUYE
+HYE20251015,Eric UWAMAHORO,f,,,eric.uwamahoro@rp.ac.rw,ICT,4,2025,HUYE
+HYE20251147,Marie NSABIMANA,,19/11/2001,,marie.nsabimana@rp.ac.rw,data science,2,2025,HUYE
+HYE20221008,Emmanuel Mukandori,,09-28-2003,,emmanuel.mukandori@rp.ac.rw,Data Science,4,2022,HUYE
